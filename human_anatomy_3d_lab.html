@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b13">
+<title>HUMAN // 3D Anatomy Lab</title>
+<style>
+:root{--bg:#080b13;--panel:#101827;--line:#26354b;--cyan:#72e5e8;--violet:#a99aff;--muted:#8b9bb1}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#17253a 0%,#080b13 55%);color:#edf5ff;font-family:Inter,system-ui,Arial,sans-serif;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;border-bottom:1px solid #26354b;background:#080b13cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.brand{letter-spacing:.22em;font-size:12px;color:var(--cyan);font-weight:800}.status{font-size:11px;color:#9fb3c9;letter-spacing:.12em}
+main{max-width:1450px;margin:auto;padding:34px 4vw 50px}
+.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+h1{font-size:clamp(34px,6vw,76px);line-height:.95;letter-spacing:-.055em;margin:14px 0 12px;font-weight:800}
+h1 span{color:var(--violet)}.intro{max-width:680px;color:#aab8ca;line-height:1.65;font-size:14px}
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:18px;margin-top:30px}
+.panel{background:linear-gradient(145deg,#111b2b,#0c1320);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 20px 60px #0005}
+.panel h2{font-size:12px;letter-spacing:.18em;color:#b7c7d9;margin:0 0 16px;text-transform:uppercase}
+.feature{padding:12px 0;border-bottom:1px solid #26354b}.feature:last-child{border:0}.feature b{display:block;font-size:13px;margin-bottom:4px}.feature small{color:var(--muted);line-height:1.5}
+.pill{display:inline-block;border:1px solid #31515d;border-radius:30px;padding:6px 10px;color:var(--cyan);font-size:10px;letter-spacing:.12em;margin-bottom:14px}
+.viewer{min-height:680px;overflow:hidden;padding:0;position:relative;background:#070b13}
+.viewer-top{padding:14px 18px;border-bottom:1px solid #26354b;display:flex;justify-content:space-between;gap:10px;align-items:center;background:#0b1220}
+.viewer-top strong{font-size:12px;letter-spacing:.13em}.viewer-top span{font-size:10px;color:var(--muted)}
+iframe{width:100%;height:630px;border:0;background:#080b13}
+.open{position:absolute;right:18px;bottom:18px;background:#a99aff;color:#0b0d18;text-decoration:none;padding:12px 17px;border-radius:10px;font-weight:800;font-size:12px;box-shadow:0 8px 28px #0008}
+.note{margin-top:18px;color:#71839b;font-size:11px;line-height:1.6}
+footer{padding:20px 5vw;border-top:1px solid #26354b;color:#74849a;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.viewer{min-height:620px}iframe{height:570px}header{padding:15px 4vw}.status{display:none}}
+</style>
+</head>
+<body>
+<header><div class="brand">HUMAN // ANATOMY LAB</div><div class="status">INTERACTIVE 3D ATLAS · EDUCATION MODE</div></header>
+<main>
+  <div class="eyebrow">Digital anatomy experience / 001</div>
+  <h1>INSIDE THE<br><span>HUMAN BODY.</span></h1>
+  <p class="intro">Исследуй человеческий организм в интерактивном 3D: вращай модель, приближай отдельные области и переключай анатомические системы — от скелета и мышц до органов, сосудов и нервов.</p>
+  <div class="layout">
+    <aside class="panel">
+      <div class="pill">LIVE 3D EXPERIENCE</div>
+      <h2>Что можно изучить</h2>
+      <div class="feature"><b>01 / Скелет</b><small>Кости, череп, позвоночник и суставы.</small></div>
+      <div class="feature"><b>02 / Органы</b><small>Сердце, лёгкие, мозг, печень, почки и пищеварительная система.</small></div>
+      <div class="feature"><b>03 / Сосуды</b><small>Артерии и вены — основные пути кровообращения.</small></div>
+      <div class="feature"><b>04 / Мышцы и нервы</b><small>Слои мышц и нервная система.</small></div>
+      <div class="feature"><b>05 / Управление</b><small>Вращение, масштабирование, выбор и скрытие слоёв.</small></div>
+      <p class="note">Подсказка: на телефоне используй два пальца для приближения и перетаскивание для вращения модели.</p>
+    </aside>
+    <section class="panel viewer">
+      <div class="viewer-top"><strong>ANATOMY VIEWPORT</strong><span>Загрузка 3D-модели может занять несколько секунд</span></div>
+      <iframe src="https://cogni.cards/anatomy/" title="Интерактивная 3D-анатомия" allow="fullscreen; accelerometer; gyroscope" loading="eager"></iframe>
+      <a class="open" href="https://cogni.cards/anatomy/" target="_blank" rel="noopener">ОТКРЫТЬ 3D-АТЛАС ↗</a>
+    </section>
+  </div>
+  <p class="note">Учебная визуализация. Анатомические модели показывают типичное строение организма и не предназначены для медицинской диагностики.</p>
+</main>
+<footer><span>HUMAN // ANATOMY LAB</span><span>3D-модель и интерактивный атлас предоставляются Cogni Anatomy.</span></footer>
+</body>
+</html>
